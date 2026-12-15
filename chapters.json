@@ -1,0 +1,102 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Heuristics and problem representations",
+    "part": "I · Search strategies"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Building a search policy",
+    "part": "I · Search strategies"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Guarantees and tradeoffs of heuristic ordering",
+    "part": "I · Search strategies"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Deriving guidance from smaller models",
+    "part": "I · Search strategies"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Models for measuring search effort",
+    "part": "II · Performance models"
+  },
+  {
+    "file": "docs/app-5-a.md",
+    "title": "Appendix 5-A. Branching-process tools",
+    "part": "II · Performance models"
+  },
+  {
+    "file": "docs/app-5-b.md",
+    "title": "Appendix 5-B. Expected work conditioned on extinction",
+    "part": "II · Performance models"
+  },
+  {
+    "file": "docs/app-5-c.md",
+    "title": "Appendix 5-C. Proof supplement for the random-cost tree",
+    "part": "II · Performance models"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Heuristic precision and the work of A*",
+    "part": "II · Performance models"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Search when estimates can overshoot",
+    "part": "II · Performance models"
+  },
+  {
+    "file": "docs/app-7-a.md",
+    "title": "Appendix 7-A. Why path barriers can rise",
+    "part": "II · Performance models"
+  },
+  {
+    "file": "docs/app-7-b.md",
+    "title": "Appendix 7-B. Proof supplement for pessimistic substitution",
+    "part": "II · Performance models"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Game algorithms and models",
+    "part": "III · Game search"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Measuring game-tree search",
+    "part": "III · Game search"
+  },
+  {
+    "file": "docs/app-9-a.md",
+    "title": "Appendix 9-A. Following the first game-search proof",
+    "part": "III · Game search"
+  },
+  {
+    "file": "docs/app-9-b.md",
+    "title": "Appendix 9-B. Checking the sixth game-search theorem",
+    "part": "III · Game search"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Judging the moves that search finds",
+    "part": "III · Game search"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "Edition and notation",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Synthesis and self-checks",
+    "part": "Guide"
+  }
+]
